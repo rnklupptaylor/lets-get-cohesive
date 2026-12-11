@@ -2,6 +2,9 @@
   "name": "lets-get-cohesive",
   "compatibility_date": "2025-09-01",
   "assets": { "directory": "./build/deploy" },
+  "workers_dev": true,
+  // Own address; the workers.dev address above keeps working.
+  "routes": [{ "pattern": "lets-get-cohesive.tinymatter.app", "custom_domain": true }],
   "preview_urls": true,
   "previews": {}
 }

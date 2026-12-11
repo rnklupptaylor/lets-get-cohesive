@@ -4,7 +4,7 @@ A bilingual teaching simulation for exploring cohesion, surface tension, surfact
 
 | Branch | Address |
 | --- | --- |
-| `main` | https://lets-get-cohesive.ipt-apps.workers.dev/ |
+| `main` | https://lets-get-cohesive.tinymatter.app/ |
 | `dev` | https://dev-lets-get-cohesive.ipt-apps.workers.dev/ |
 
 ![Let’s Get Cohesive showing a water drop and its measurements](docs/screenshot.jpg)

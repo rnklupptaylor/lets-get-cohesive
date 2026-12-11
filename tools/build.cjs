@@ -18,6 +18,8 @@ if (baseline) {
   const footer = '<p class="credit" id="credit"><span data-t="credit"></span>' +
     '<br><span id="appVersion">v' + version + '</span></p>';
   fs.writeFileSync(target, source.replace(credit, () => footer));
+  // Self-hosted fonts: the app loads nothing from other sites.
+  fs.cpSync(path.join(root, 'src', 'fonts'), path.join(outputDir, 'fonts'), { recursive: true });
 }
 
 console.log('Built ' + path.relative(root, target));
